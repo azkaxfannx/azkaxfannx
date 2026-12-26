@@ -1,34 +1,38 @@
 # Azka Syams Maulana
 
-Full-stack engineer in Cilacap, Indonesia. I build software that businesses run on every day: an omnichannel customer service platform, payment and biller gateways, accounting and boarding-house management, school operations, and venue systems with live AI cameras and Android apps.
+Full-stack engineer in Indonesia (UTC+7). I build web products that take real payments and run them in production: database, API, front end, payment integration, tests and server.
 
-[Portfolio](https://azkasyams.xyz) · [Resume (PDF)](https://azkasyams.xyz/Azka%20Syams%20Maulana%20-%20Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/azka-maulana/) · azkamaulana6789@gmail.com
+**Available now for remote work**, as a contractor or employee.
 
-## Now
+[Portfolio](https://azkasyams.xyz) · [LinkedIn](https://www.linkedin.com/in/azka-maulana/) · azkamaulana6789@gmail.com
 
-- **XML Tronik**, Full-Stack Engineer, since June 2026: FastChat, payment and biller gateways, Kos Manager, XML Akuntansi.
-- **PT Muda Mudi Bersinergi**, Full-Stack & Python Developer, since April 2026: Padlix, 8Vision.
+## My own products, built and operated alone
 
-## Selected work
+| Product | What it does | Stack |
+| --- | --- | --- |
+| [Rukodigi](https://rukodigi.com/docs/api) | Online store for digital goods. Matches incoming QR payments to orders automatically and gives resellers a REST API. 900+ automated tests. | React Router, NestJS, PostgreSQL, Drizzle, BullMQ |
+| [Bochi Ticket](https://ticket.bochihub.com) | Event ticketing with 28+ payment methods and QR e-tickets, created in background queues. | Next.js, NestJS, PostgreSQL, Redis, BullMQ |
+| Payment service | One API in front of two payment providers, with client authentication, fees per client and status webhooks. | NestJS, Prisma, PostgreSQL, Redis |
 
-| Product | What it is |
+## Work for employers and clients
+
+| Product | What it does |
 | --- | --- |
-| [FastChat](https://chat.fastcode.co.id) | Six chat channels in one customer service queue, used every day by three companies. |
-| [Padlix](https://padlix.id) | Padel platform that brings AI cameras, match recording, live streams, analysis and court booking together. |
-| [Kos Manager](https://www.kosmanager.com) | Boarding-house management: rooms, tenants, income and expenses in one dashboard, plus a free public page for each property. |
-| [8Vision](https://8vision.mudamudiworks.com) | Billiard venue software: a timer on every table, food orders by QR from the customer's phone and one automatic bill. |
-| [VistaPix](https://vistapix.id) | Turns a tablet and a thermal printer into a self-service photo booth: guests pay by QRIS and get their print in about 8 seconds. |
-| [Bochi Ticket](https://ticket.bochihub.com) | Event ticketing where organizers sell for free and buyers choose from 28+ payment methods for a QR e-ticket. |
+| [FastChat](https://chat.fastcode.co.id) | WhatsApp, Telegram, Instagram, Messenger and more in one support inbox, used every day by three companies. |
+| [Padlix](https://padlix.id) | Booking, match recording and live streams for padel venues. |
+| [8Vision](https://8vision.mudamudiworks.com) | Billiard venue software: a timer on every table, food orders by QR code and one automatic bill. |
+| [Kos Manager](https://www.kosmanager.com) | Property management: tenants, invoices, payments and a public page for each property. |
+| [VistaPix](https://vistapix.id) | Photo booth that prints from the browser to thermal printers over USB, serial and Bluetooth. |
 
-Most of this code lives in private company repositories.
+The code for these products is in private repositories. I can walk you through the code of my own products on a call.
 
 ## Stack
 
-- **Languages:** TypeScript, JavaScript, PHP, Python, C#, Go, Dart, SQL
-- **Frameworks:** Next.js, React, NestJS, Express, tRPC, Laravel, Filament, .NET Framework, Astro, Flutter
-- **Data:** PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, Redis, Prisma, BullMQ
-- **Infrastructure:** Linux, Windows Server, Docker, Nginx, PM2, Jenkins, Cloudflare, Vercel
+- **Main:** TypeScript, Next.js, React, NestJS, PostgreSQL, Redis, BullMQ
+- **Also used in production:** Laravel, Flutter, Go, .NET, Python
+- **Payments:** Midtrans, DOKU, bank virtual accounts, QR payments, e-wallets
+- **Servers:** Linux, Docker, Nginx, Cloudflare
 
 ## Languages
 
-Indonesian (native), English (professional working proficiency), Japanese (professional subtitle translator since 2022).
+English (professional working proficiency), Indonesian (native), Japanese (subtitle translator since 2022).
